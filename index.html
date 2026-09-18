@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="https://i.ibb.co/C55JQDHZ/raizz.png" />
+    <link rel="apple-touch-icon" href="https://i.ibb.co/C55JQDHZ/raizz.png" />
+    <meta name="theme-color" content="#1a2e1a" />
+    <title>RAIZZ</title>
+    <!-- Preload critical image assets to prevent visual layout popping/shifting on iOS Safari -->
+    <link rel="preload" as="image" href="https://i.ibb.co/ZZ3fqqq/1776116064918.png" />
+    <link rel="preload" as="image" href="https://i.ibb.co/YH72yg9/patitour-2026-03-27-T080320-271.png" />
+  </head>
+  <body style="margin: 0; background-color: #10310b;">
+    <div id="root">
+      <!-- Instant Premium App Shell Welcomer matching the RAIZZ Brand -->
+      <style>
+        .instant-welcomer {
+          position: fixed;
+          inset: 0;
+          z-index: 99999;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: space-between;
+          padding: 6rem 1.5rem;
+          text-align: center;
+          margin: 0 auto;
+          box-sizing: border-box;
+          background-image: url("https://i.ibb.co/ZZ3fqqq/1776116064918.png");
+          background-size: cover;
+          background-position: center;
+          background-repeat: no-repeat;
+        }
+        .instant-welcomer::before {
+          content: "";
+          position: absolute;
+          inset: 0;
+          z-index: -1;
+          background: rgba(16, 49, 11, 0.82);
+          backdrop-filter: blur(24px);
+          -webkit-backdrop-filter: blur(24px);
+        }
+        .instant-logo-wrap {
+          background-color: #10310b;
+          width: 9rem;
+          height: 9rem;
+          border-radius: 50%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          margin: 2rem auto 0 auto;
+          box-shadow: 0 25px 50px -12px rgba(0,0,0,0.5);
+          border: 1px solid rgba(219, 192, 95, 0.3);
+          overflow: hidden;
+        }
+        .instant-logo {
+          height: 6rem;
+          width: 6rem;
+          object-fit: contain;
+        }
+        .instant-content {
+          width: 100%;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+        }
+        .instant-script {
+          color: #ffffff;
+          font-size: 1.75rem;
+          font-style: italic;
+          opacity: 0.9;
+          margin: 2.5rem 0 1rem 0;
+          font-family: Georgia, Garamond, serif;
+        }
+        .instant-divider {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 0.75rem;
+          width: 100%;
+          max-width: 240px;
+          margin: 0.5rem auto 2rem auto;
+        }
+        .instant-line {
+          height: 1px;
+          flex: 1;
+          background: linear-gradient(to right, transparent, #dbc05f);
+          opacity: 0.6;
+        }
+        .instant-line.right {
+          background: linear-gradient(to left, transparent, #dbc05f);
+        }
+        .instant-dot {
+          width: 6px;
+          height: 6px;
+          border-radius: 50%;
+          background-color: #dbc05f;
+          box-shadow: 0 0 10px rgba(219,192,95,0.6);
+        }
+        .instant-title {
+          font-family: "Cormorant Garamond", Georgia, serif;
+          font-style: italic;
+          color: #dbc05f;
+          font-size: 1.65rem;
+          line-height: 1.35;
+          margin: 1.5rem 0;
+          font-weight: normal;
+        }
+        .instant-footer {
+          width: 100%;
+          display: flex;
+          flex-direction: column;
+          gap: 0.75rem;
+          align-items: center;
+          margin-top: 1rem;
+        }
+        .instant-button {
+          background-color: #dbc05f;
+          color: #10310b;
+          font-weight: bold;
+          font-size: 11px;
+          text-transform: uppercase;
+          letter-spacing: 0.15em;
+          padding: 1rem 2rem;
+          border-radius: 9999px;
+          border: none;
+          max-width: 320px;
+          width: 80%;
+          box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+          white-space: nowrap;
+          text-decoration: none;
+          display: inline-block;
+          border-bottom: 2px solid rgba(0,0,0,0.1);
+        }
+        .instant-subtitle {
+          color: rgba(255, 255, 255, 0.6);
+          font-weight: bold;
+          letter-spacing: 0.2em;
+          font-size: 11px;
+          text-transform: uppercase;
+          margin-top: 0.5rem;
+          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+        .instant-sub-credit {
+          color: rgba(219, 192, 95, 0.3);
+          font-size: 9px;
+          text-transform: uppercase;
+          letter-spacing: 0.3em;
+          font-weight: 500;
+          margin-top: 2rem;
+          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+      </style>
+      <div class="instant-welcomer">
+        <div class="instant-logo-wrap">
+          <img src="https://i.ibb.co/YH72yg9/patitour-2026-03-27-T080320-271.png" alt="RAIZZ" class="instant-logo" />
+        </div>
+        <div class="instant-content">
+          <p class="instant-script">From sacred nature to your plate</p>
+          <div class="instant-divider">
+            <div class="instant-line"></div>
+            <div class="instant-dot"></div>
+            <div class="instant-line right"></div>
+          </div>
+          <h2 class="instant-title">Nourish your body,<br />mind, and soul.</h2>
+        </div>
+        <div class="instant-footer">
+          <button class="instant-button">START YOUR NOURISHMENT JOURNEY</button>
+          <p class="instant-subtitle">100% GLUTEN, DAIRY & SUGAR FREE</p>
+          <p class="instant-sub-credit">Made with love by Bruna Chamelette</p>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
